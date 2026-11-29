@@ -1,5 +1,16 @@
 # AGENTS.md
 
+> ⚠️ **AI 署名约定**（AI Signature Policy）：本地初始提交未检出 AI 署名；后续如出现署名需求，每次单独询问。
+> 记录于 2026-11-29，触发场景：首次 push origin main，检出 0 条署名。
+> 约定：每次单独询问
+> 修改约定请直接编辑本行。
+>
+> ⚠️ **贡献者身份约定**（Author Identity Policy）：本地提交使用用户指定身份；发现其他作者身份时暂停并询问。
+> 记录于 2026-11-29，触发场景：首次 push origin main，检出 0 个名单外作者。
+> 约定：每次单独询问
+> 允许身份：notebook <tiankongzhise@163.com>
+> 修改约定请直接编辑本行。
+
 本文件只保存稳定约束、必读入口和文档地图。当前阶段、验证结果、批准状态和未决事项统一读写 [PROJECT_STATUS](docs/PROJECT_STATUS.md)。
 
 ## 每次任务开始时的最低阅读
