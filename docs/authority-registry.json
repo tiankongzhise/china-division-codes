@@ -6,6 +6,7 @@
     "change_requests": "docs/changes/",
     "fetch_scope_rate_limit_and_interface_facts": "docs/FETCH_PLAN.md",
     "project_goals_and_acceptance": "docs/PRD.md",
+    "level5_statistical_code_research": "docs/LEVEL5_STATISTICAL_CODE_RESEARCH.md",
     "architecture_and_data_fields": "docs/ARCHITECTURE.md",
     "development_commands": "docs/DEVELOPMENT.md",
     "test_strategy": "docs/TEST_PLAN.md",

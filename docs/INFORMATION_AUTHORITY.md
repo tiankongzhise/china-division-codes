@@ -7,6 +7,7 @@
 | 已批准基线的变更提案与实施记录 | `docs/changes/` |
 | 抓取范围、限速、接口事实 | `docs/FETCH_PLAN.md` |
 | 项目目标和验收 | `docs/PRD.md` |
+| 村级段/“第五级”统计用区划代码编制与发布调研 | `docs/LEVEL5_STATISTICAL_CODE_RESEARCH.md` |
 | 架构与数据字段 | `docs/ARCHITECTURE.md` |
 | 开发命令 | `docs/DEVELOPMENT.md` |
 | 测试策略 | `docs/TEST_PLAN.md` |

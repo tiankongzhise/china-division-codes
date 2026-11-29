@@ -2,7 +2,7 @@
 
 ## 当前阶段
 
-Plan A（权威四级行政区划抓取）已完成 canonical 校正并通过本地验证；用户已接受该结果作为后续使用/发布基线（D-0008），并批准本次推送（D-0009）。当前进入第五级编制/发布来源调研。Plan B/C 未批准、未执行。数据尚未发布。
+Plan A（权威四级行政区划抓取）已完成 canonical 校正并通过本地验证；用户已接受该结果作为后续使用/发布基线（D-0008），相关提交已按 D-0009 推送到 `origin/main`。第五级编制/发布来源调研已完成，当前停在调研结论审阅门。Plan B/C 未批准、未执行。数据尚未发布。
 
 ## 已完成
 
@@ -10,10 +10,10 @@ Plan A（权威四级行政区划抓取）已完成 canonical 校正并通过本
 - 创建 Public GitHub 远端：`tiankongzhise/china-division-codes`。
 - 配置仓库级 Git 身份：`notebook <tiankongzhise@163.com>`。
 - 使用 SSH remote：`git@github-tk:tiankongzhise/china-division-codes.git`。
-- 完成民政部接口轻量探针和第五级编码来源调研。
+- 完成民政部接口轻量探针和第五级编码来源初步调研。
 - 编写抓取计划：见 `docs/FETCH_PLAN.md`。
-- 初始化提交已推送到 `origin/main`；后续本地提交尚未推送。
-- canonical 校正实现与文档已提交为本地提交 `0a5e6c2`（未推送）。
+- 初始化、canonical 校正和 D-0008/D-0009 记录等提交已推送到 `origin/main`（最近推送的 HEAD 为 `a14a325`）。
+- 完成第五级/村级段编制主体、地方公开实例和公示义务边界调研，权威记录为 `docs/LEVEL5_STATISTICAL_CODE_RESEARCH.md`；`AGENTS.md`、`docs/INFORMATION_AUTHORITY.md`、`docs/authority-registry.json`、`docs/PROJECT_DISCOVERY.md`、`docs/FETCH_PLAN.md` 已建立入口或引用。
 - 按 D-0005 完成 `getList` 四级树抓取：451/451 个目标成功，抓取失败数为 0。
 - 按 D-0007 / CR-0001 完成 canonical 表格分页抓取：42/42 页成功，接口总数与收集行数均为 41,935。
 - 生成 canonical 四级产物：`admin_levels_1_4_20251231.csv/json`、`tree_only_rows_20251231.csv`、`table_only_rows_20251231.csv`、`validation_report.json`；这些文件按 `.gitignore` 不提交。
@@ -37,6 +37,8 @@ Plan A（权威四级行政区划抓取）已完成 canonical 校正并通过本
 - 2026-11-29：独立复核通过：42 个 canonical 原始页状态均为 200、页码连续、总行数 41,935；CSV 键集与原始页规范化键集一致；嵌套 JSON 节点总数 41,935、根节点 34。
 - 2026-11-29：`getList` 树与 canonical 表全量差异为 `tree_only_count=135`、`table_only_count=28`；差异行已单独导出，不进入正式 CSV/JSON。
 - 2026-11-29：`type` 精确补充覆盖 41,907/41,935 行；缺失的 28 行正好等于 `table_only` 行，类型冲突数为 0。
+- 2026-11-29：第五级调研文档本地链接扫描、`authority-registry.json` JSON 解析、Notebook JSON 解析、全部 Notebook code cell 语法编译、`scripts/execute_notebook.py` 编译、秘密扫描、`git diff --check` 均通过。
+- 2026-11-29：第五级调研关键官方来源抽样复核通过：国家统计局 2025-08-25 咨询答复、国家统计局 2025-04-09 城乡划分说明、民政部令第 79 号、青海省民政厅村（居）民委员会统一社会信用代码赋码通知。
 
 ## 当前风险
 
@@ -45,5 +47,7 @@ Plan A（权威四级行政区划抓取）已完成 canonical 校正并通过本
 - 28 行 canonical 表新增/差异行没有 `type`；项目不从名称后缀推断类型。
 - 台湾省为官方占位行 `资料暂缺`，没有数字 `code12`。
 - 村/社区实体接口依赖页面实测行为，稳定性弱于文档接口；Plan B 未批准。
+- 第五级/村级段调研是证据驱动的省市抽样核查，不是全部省市网站的穷尽审计；桂林等动态站点实例置信度较低，需人工复核后才能作为强证据。
+- 统计用村级段公开义务问题只作法规与官方口径调研，不构成政府信息公开争议中的法律定论。
 - Public 仓库尚未选择许可证。
-- 后续本地提交尚未推送；push 需当次明确授权并完成署名/作者检查。
+- 后续提交如需推送，push 需当次明确授权并完成署名/作者检查。

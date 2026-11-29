@@ -38,6 +38,7 @@
 | 抓取范围、接口事实、限速、审批事项 | [FETCH_PLAN](docs/FETCH_PLAN.md) | 抓取政策变化时更新；批准证据写 [DECISIONS](docs/DECISIONS.md) |
 | 项目目标、范围、验收标准 | [PRD](docs/PRD.md) | 批准后实质变化先建 `docs/changes/CR-<id>.md` |
 | 调研证据、初始化事实 | [PROJECT_DISCOVERY](docs/PROJECT_DISCOVERY.md) | 新证据写入该文件；形成选择后同步 [DECISIONS](docs/DECISIONS.md) |
+| 村级段/“第五级”统计用区划代码编制与发布调研 | [LEVEL5_STATISTICAL_CODE_RESEARCH](docs/LEVEL5_STATISTICAL_CODE_RESEARCH.md) | 新增证据、地方公开实例或结论变化时更新 |
 | 架构、模块边界、数据字段 | [ARCHITECTURE](docs/ARCHITECTURE.md) | 结构或字段变化时更新 |
 | 开发命令、环境、维护流程 | [DEVELOPMENT](docs/DEVELOPMENT.md) | 命令或流程变化时更新，验证快照写 PROJECT_STATUS |
 | 测试策略与验收设计 | [TEST_PLAN](docs/TEST_PLAN.md) | 测试策略变化时更新，实际结果写 PROJECT_STATUS |
