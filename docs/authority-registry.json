@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "authorities": {
+    "project_status": "docs/PROJECT_STATUS.md",
+    "decisions_and_approvals": "docs/DECISIONS.md",
+    "change_requests": "docs/changes/",
+    "fetch_scope_rate_limit_and_interface_facts": "docs/FETCH_PLAN.md",
+    "project_goals_and_acceptance": "docs/PRD.md",
+    "architecture_and_data_fields": "docs/ARCHITECTURE.md",
+    "development_commands": "docs/DEVELOPMENT.md",
+    "test_strategy": "docs/TEST_PLAN.md",
+    "git_identity_transport_and_push_policy": "docs/GIT_GOVERNANCE.md",
+    "commit_message_policy": "docs/COMMIT_MESSAGES.md",
+    "information_authority_map": "docs/INFORMATION_AUTHORITY.md"
+  }
+}
