@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS/editor
+.DS_Store
+Thumbs.db
+*.tmp
+*.bak
+
+# Crawl outputs are large and reproducible; publish curated releases separately.
+data/raw/*
+data/processed/*
+data/state/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+!data/state/.gitkeep
+
+# Local secrets and overrides
+.env
+.env.*
