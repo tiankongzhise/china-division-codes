@@ -12,7 +12,8 @@ Plan A（权威四级行政区划抓取）已完成 canonical 校正并通过本
 - 使用 SSH remote：`git@github-tk:tiankongzhise/china-division-codes.git`。
 - 完成民政部接口轻量探针和第五级编码来源调研。
 - 编写抓取计划：见 `docs/FETCH_PLAN.md`。
-- 初始化提交已推送到 `origin/main`；后续两个本地提交尚未推送。
+- 初始化提交已推送到 `origin/main`；后续本地提交尚未推送。
+- canonical 校正实现与文档已提交为本地提交 `0a5e6c2`（未推送）。
 - 按 D-0005 完成 `getList` 四级树抓取：451/451 个目标成功，抓取失败数为 0。
 - 按 D-0007 / CR-0001 完成 canonical 表格分页抓取：42/42 页成功，接口总数与收集行数均为 41,935。
 - 生成 canonical 四级产物：`admin_levels_1_4_20251231.csv/json`、`tree_only_rows_20251231.csv`、`table_only_rows_20251231.csv`、`validation_report.json`；这些文件按 `.gitignore` 不提交。
